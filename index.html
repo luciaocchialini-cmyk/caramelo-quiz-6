@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Caramelo Quiz 6</title>
-<meta name="claude:search" content="Jogo de quebra-cabeças em português e inglês com 51 perguntas muito difíceis em 5 mundos: floresta, deserto, mar, vulcão e Lua. Tem 5 chefões, engarrafamento, desenho secreto, espelhos, palavra de 5 letras, potes de tinta, guarda-roupa do cachorro caramelo, medalhas, desafio do dia, treino, dois jogadores, diploma e três modos: Clássico, Tranquilo e Pesadelo.">
+<meta name="claude:search" content="Jogo de quebra-cabeças em português e inglês com 51 perguntas muito difíceis em 5 mundos: floresta, deserto, mar, vulcão e Lua. Tem 5 chefões, engarrafamento, desenho secreto, espelhos, palavra de 5 letras e potes de tinta. Siga o gato Dom Bigode e recupere a coroa do cachorro caramelo.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Siga Dom Bigode por 5 mundos e recupere a coroa. O mais difícil da série!">
 <meta name="theme-color" content="#ffffff">
@@ -108,32 +108,12 @@ dl{margin:0}dt{font-size:18px}dd{margin:0 0 12px;font-size:26px;}
 .ganhou .cara{width:min(60vw,36vh)}
 
 
-/* Extras */
-.pag .sub2{font-size:19px;color:#7c3a10}
-.grade6{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:12px}
-.cartao{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:6px;padding:12px 8px;border:6px solid var(--borda);border-radius:8px;background:#fff;text-align:center;text-decoration:none;font:inherit;font-size:19px;line-height:1.1}
-.cartao .des{width:62px;height:62px;flex:none}.cartao img{border-radius:16px;border:3px solid #000}.cartao.on{background:#ffe27a}.cartao.fechado{background:#ececec;color:#555}.cartao b{display:block;font-weight:400;font-size:22px;color:#000}.cartao small{font-size:16px;color:#7c3a10}.cartao .n{font-size:36px}
-#extras .cartao{background:var(--cor);min-height:118px;font-size:22px;justify-content:center}#extras .cartao small{color:#000}
-#espelho .cara{height:min(30vh,230px)}#espelho{margin-bottom:10px}
-label{display:block;margin:0 0 12px;font-size:20px}input,select,textarea{display:block;width:100%;margin-top:4px;padding:8px 12px;border:5px solid #000;border-radius:6px;background:#fff;color:#000;font:22px/1.2 Patrick,cursive}textarea{resize:none}#curl{font-size:17px}
-#dipi{width:min(100%,440px);display:block;margin:0 auto 14px;-webkit-touch-callout:default}#dipc{display:none}
-.linha6{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
-#quadros{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:auto 0}figure{margin:0;border:7px solid #000;background:#fff;display:flex;flex-direction:column}figure div{position:relative;aspect-ratio:1;overflow:hidden}figure i{position:absolute}figure svg{width:100%!important;height:100%!important;display:block}figcaption{padding:8px 10px;border-top:5px solid #000;background:#ffe27a;font-size:20px;line-height:1.15;flex:1}#hqt{text-align:center;font-size:clamp(34px,9vw,54px);margin:12px 0}#hqvai{align-self:center;margin:16px 0}
-@media(max-width:600px){#quadros{grid-template-columns:1fr;gap:9px}figure{flex-direction:row}figure div{height:min(24vh,200px);flex:none}figcaption{border:0;border-left:5px solid #000;display:grid;place-items:center;text-align:center;font-size:21px}}
-#luinha{position:absolute;left:12px;top:6px;width:48px;height:48px;padding:2px;border:0;background:none}#luinha .des{width:42px;height:42px}
-#aviso{position:fixed;z-index:80;left:50%;top:10px;transform:translateX(-50%);display:flex;align-items:center;gap:10px;padding:8px 18px;border:6px solid #000;border-radius:10px;background:#ffe27a;font-size:22px;line-height:1.1;width:max-content;max-width:94vw}#aviso .des{width:46px;height:46px;flex:none}
-.chuva{position:fixed;inset:0;z-index:70;pointer-events:none;overflow:hidden}.chuva i{position:absolute;top:-60px;width:46px;animation:cai 2.8s linear infinite both}.chuva .des{width:46px;height:46px}
 /* Barra do jogo */
-.linhav{display:flex;align-items:center;gap:10px;margin-top:6px}.linhav .barra{flex:1;margin:0}#vidas{margin:0;font-size:18px;flex:none}#vidas svg{width:30px!important;height:30px!important;margin:-4px 0}#jogo .topo #mus{margin-left:auto}
-.placar5{gap:8px;height:48px}#rua{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.placar5 svg:not(.cara){width:24px;height:24px;vertical-align:-5px}#ossos{white-space:nowrap;color:#000}
-#dica{border:4px solid var(--borda);border-radius:7px;background:#ffe27a;min-height:40px;padding:0 10px;font-size:18px;white-space:nowrap}
-#mus{width:46px;padding:0!important;display:grid;place-items:center}#mus .des{width:26px;height:26px}#mus.off{opacity:.45;background:#fff}
-#num.rot{font-size:30px;width:auto}#q.jogada{font-size:clamp(20px,5.2vw,31px);line-height:1.12;padding:8px 0}
-.cf .des{width:1.9em;height:1.9em;margin-right:.25em}#dicona{position:fixed;inset:0;z-index:60;background:#0008;display:grid;place-items:center;padding:20px}#dicona div{background:#ffe27a;border:7px solid #000;border-radius:10px;padding:20px;max-width:440px;text-align:center;font-size:25px;line-height:1.2}#dicona p{margin:0 0 16px}
+.linhav{display:flex;align-items:center;gap:10px;margin-top:6px}.linhav .barra{flex:1;margin:0}#vidas{margin:0;font-size:18px;flex:none}#vidas svg{width:30px!important;height:30px!important;margin:-4px 0}
+.placar5{gap:8px;height:48px}#rua{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.placar5 svg:not(.cara){width:24px;height:24px;vertical-align:-5px}
+#q.jogada{font-size:clamp(20px,5.2vw,31px);line-height:1.12;padding:8px 0}
+.cf .des{width:1.9em;height:1.9em;margin-right:.25em}
 #palco:not(:empty)+#rs:empty{display:none}#palco .ops{margin-top:4px}#palco button,.tab,.pistas{font-family:inherit}
-#gatao .anda{position:fixed;z-index:20;bottom:12%;left:0;width:110px;pointer-events:none;animation:passeia 5s linear both}#gatao .parado{position:fixed;z-index:20;right:4px;bottom:4px;width:80px;pointer-events:none}#gatao .des{width:100%;height:100%}@keyframes passeia{from{transform:translateX(-120px)}50%{transform:translateX(48vw) translateY(-14px) rotate(8deg)}to{transform:translateX(105vw)}}
-#gatao.escuro{position:fixed;inset:0;z-index:20;background:#000e;color:#fff;display:grid;place-items:center;font-size:30px;text-align:center;padding:20px;pointer-events:none}#gatao.escuro b{font-weight:400}
-.dorme{position:absolute;z-index:15;border:6px solid #000;border-radius:7px;background:#dfe3e8;padding:2px;display:flex;flex-direction:column;align-items:center;justify-content:center;font:inherit;line-height:1}.dorme .des{height:62%!important;width:auto!important}.dorme small{font-size:15px}
 /* Brincadeiras do Caramelo Quiz 6 */
 .termo{width:min(100%,460px);display:grid;gap:10px}.linhas{display:grid;gap:4px;justify-content:center}.linhas div{display:grid;grid-template-columns:repeat(5,min(12vw,5.6vh,54px));gap:4px}.linhas b{aspect-ratio:1;display:grid;place-items:center;border:4px solid #000;border-radius:5px;font-weight:400;font-size:min(8vw,4.2vh,36px);line-height:1}.teclas{display:grid;gap:5px}.teclas div{display:flex;gap:4px;justify-content:center}.teclas button{flex:1;max-width:46px;height:min(6.4vh,48px);padding:0;border:3px solid #000;border-radius:5px;background:#fff;font-size:21px}.termo .sim{background:#58b947}.termo .quase{background:#ffd21f}.termo .nao{background:#9aa1a9}
 .potes{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:14px 9px;width:min(100%,440px)}.potes button{height:min(23vh,172px);padding:3px;border:5px solid #000;border-top:0;border-radius:0 0 18px 18px;background:#fff!important;display:flex;flex-direction:column-reverse;overflow:hidden}.potes i{height:25%;width:100%;display:grid;place-items:center;font-style:normal;font-size:17px;border-top:2px solid #0003}.potes .pega{transform:translateY(-10px);outline:5px solid #ffd21f}
@@ -156,8 +136,6 @@ label{display:block;margin:0 0 12px;font-size:20px}input,select,textarea{display
 /* Final */
 #festa .des{width:100%;height:auto;display:block}#foto{flex-wrap:nowrap!important}
 .venceu #foto .cara{height:min(36vh,330px)}#foto{position:relative;display:flex!important;align-items:flex-end;gap:0!important}#foto>.des{width:min(40vw,24vh);height:auto}.par{position:relative;width:min(34vw,20vh)}.par .des{width:100%;height:auto;display:block}.par i{position:absolute;left:20%;width:60%;top:-34%}
-#mia{margin:0 0 10px;font-size:21px;max-width:32ch;line-height:1.2}#mia:empty{display:none}
-.falsa{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:20px;background:#fff}.falsa h2{font-size:clamp(52px,15vw,100px)}.falsa .cara{height:40vh}.falsa span{width:min(50vw,30vh)}.falsa p{font-size:26px;margin:0}#festa .papel{z-index:5}#festa .cara{width:100%;height:auto}.falsa .cara{width:auto!important;height:40vh!important}
 .cena{position:absolute;inset:0;--l:min(100vw,620px);width:var(--l);margin:auto;color:#000}.cena>*{position:absolute}.ceu{position:absolute;inset:0;background:#fff}.ceu i{position:absolute;width:26px;opacity:.75}
 .solo{left:-100vw;right:-100vw;bottom:0;height:24vh;border-top:8px solid #000;background:radial-gradient(ellipse 34px 11px at 50% 40%,#b9b9c4 0 92%,#000 93% 100%,transparent 101%) 0 0/170px 70px,#dcdce4}
 .legenda{inset:4% 3% auto;font-size:min(9.6vw,54px);line-height:1.05;font-weight:400}.pla{right:3%;top:19%;width:16%}.fog{left:-3%;width:34%;bottom:21vh;transform:translate(0,-130vh)}
@@ -165,7 +143,7 @@ label{display:block;margin:0 0 12px;font-size:20px}input,select,textarea{display
 .cao{left:22%;width:40%;bottom:17vh;aspect-ratio:108/118;opacity:0}.cao div{position:absolute;inset:0}.x2,.x3{opacity:0}
 .balao{font-weight:400}.gat{right:2%;max-width:72%;bottom:calc(20vh + var(--l)*.45)}.esq{left:34%;bottom:calc(20vh + var(--l)*.47)}.cena .gool{inset:6% 0 auto;font-weight:400}
 @media(max-width:380px){.topo .b{padding:0 6px;font-size:17px}}
-@media(max-height:700px){.linhas div{grid-template-columns:repeat(5,5vh)}.teclas button{height:5.6vh}.arena{height:48vh}.nono,.fluxo,.laser,.vagas,.futo{max-width:40vh}.tab{font-size:16px;padding:3px 8px}.morse{gap:5px}.morse .placa{margin:0!important;min-height:38px!important}.morse>b{width:9vh}.pistas{gap:1px;font-size:17px}.placar5{height:42px}#dica{min-height:36px}#fala{min-height:40px!important}.potes button{height:20vh}}
+@media(max-height:700px){.linhas div{grid-template-columns:repeat(5,5vh)}.teclas button{height:5.6vh}.arena{height:48vh}.nono,.fluxo,.laser,.vagas,.futo{max-width:40vh}.tab{font-size:16px;padding:3px 8px}.morse{gap:5px}.morse .placa{margin:0!important;min-height:38px!important}.morse>b{width:9vh}.pistas{gap:1px;font-size:17px}.placar5{height:42px}#fala{min-height:40px!important}.potes button{height:20vh}}
 #festa{position:fixed;inset:0;z-index:50;background:#fff;overflow:hidden;text-align:center}
 #pular{position:absolute;right:10px;bottom:10px;font-size:17px;min-height:0;padding:8px 14px}
 .balao{z-index:6;padding:6px 14px;border:5px solid #000;border-radius:18px;background:#fff;font-size:min(6.2vw,32px);line-height:1.1;opacity:0}
@@ -185,14 +163,13 @@ label{display:block;margin:0 0 12px;font-size:20px}input,select,textarea{display
 <body>
 
 <section id="menu">
-  <button id="luinha" aria-label="Lua" data-des="lua"></button>
   <button class="b" id="idioma"></button>
-  <h1><span>Caramelo</span><span class="nome">Quiz 6</span><small class="sub">A Coroa Roubada</small></h1>
-  <button class="roupa" id="cao1" aria-label="Abrir o guarda-roupa"></button>
+  <h1><span>Caramelo</span><span class="nome">Quiz <span id="ed" style="display:inline">6</span></span><small class="sub">A Coroa Roubada</small></h1>
+  <button class="roupa" id="cao1" aria-label="Trocar a roupa do caramelo"></button>
   <nav>
     <button class="b" id="jogar">Começar</button>
-    <button class="b" data-vai="extras">Extras</button>
-    <button class="b" data-vai="como">Como jogar</button>
+    <button class="b" id="bcomo">Como jogar</button>
+    <button class="b" id="bcred">Créditos</button>
     <button class="b" id="continuar" hidden></button>
   </nav>
   <button class="roupa espelho" id="cao2" aria-label="Trocar a roupa do caramelo"></button>
@@ -201,103 +178,27 @@ label{display:block;margin:0 0 12px;font-size:20px}input,select,textarea{display
 </section>
 
 <section id="modos" class="pag" hidden>
-  <div class="topo"><button class="b" data-vai="menu">Voltar</button></div>
+  <div class="topo"><button class="b volta">Voltar</button></div>
   <h2>Escolha o modo</h2>
   <button class="b modo" id="classico"><b>Clássico</b><span>Errou uma, volta para a pergunta 0. Só um gênio consegue!</span><small id="rc"></small></button>
   <button class="b modo" id="tranquilo"><b>Tranquilo</b><span>Você tem 3 vidas e continua na mesma pergunta. O final é diferente!</span><small id="rt"></small></button>
-  <button class="b modo" id="pesadelo"><b>Pesadelo</b><span>Um erro só, menos tempo e perguntas fora de ordem.</span><small id="rp"></small></button>
 </section>
 <section id="como" class="pag" hidden>
-  <div class="topo"><button class="b" data-vai="menu">Voltar</button></div>
+  <div class="topo"><button class="b volta">Voltar</button></div>
   <h2>Como jogar</h2>
   <p>Dom Bigode roubou a coroa! Siga o gato por 5 mundos, da pergunta 0 até a 50. É o jogo mais difícil da série.</p>
   <ul>
+    <li><b>Clássico:</b> um erro e você volta para a pergunta 0.</li>
+    <li><b>Tranquilo:</b> são 3 vidas. Acabaram, volta para a pergunta 0.</li>
     <li>No fim de cada mundo tem um <b>chefão</b>.</li>
-    <li>Cada acerto dá 1 <b>ossinho</b>, e chefão dá 5. Uma dica custa 5.</li>
-    <li>Dica comprada fica sua para sempre.</li>
     <li>Quando aparecer a faixa vermelha, o tempo está correndo.</li>
     <li>“Recomeçar” não gasta vida, mas o tempo continua.</li>
-    <li>O gato pode aparecer para atrapalhar. Se ele deitar em um botão, toque nele!</li>
     <li>Pode usar papel e lápis!</li>
-    <li>Dizem que há segredos escondidos. Toque muito nas coisas…</li>
   </ul>
-  <p>O jogo guarda tudo só neste aparelho.</p>
-</section>
-<section id="extras" class="pag" hidden>
-  <div class="topo"><button class="b" data-vai="menu">Voltar</button></div>
-  <h2>Extras</h2>
-  <div class="grade6">
-    <button class="cartao" data-vai="roupas" data-des="a_bone"><span>Guarda-roupa</span></button>
-    <button class="cartao" data-vai="medalhas" data-des="medalha"><span>Medalhas</span></button>
-    <button class="cartao" id="edia" data-des="calendario"><span>Desafio do dia</span><small id="ediat"></small></button>
-    <button class="cartao" data-vai="treino" data-des="alvo"><span>Treino</span></button>
-    <button class="cartao" data-vai="dupla" data-des="bola"><span>Dois jogadores</span></button>
-    <button class="cartao" data-vai="criar" data-des="caneta"><span>Crie sua pergunta</span></button>
-    <button class="cartao" data-vai="diploma" data-des="carta"><span>Diploma</span></button>
-    <button class="cartao" data-vai="jogos" data-des="estrela"><span>Todos os jogos</span></button>
-    <button class="cartao" data-vai="creditos" data-des="cachorro"><span>Créditos</span></button>
-  </div>
-</section>
-<section id="roupas" class="pag" hidden>
-  <div class="topo"><button class="b" data-vai="extras">Voltar</button></div>
-  <h2>Guarda-roupa</h2>
-  <div id="espelho"></div>
-  <div id="pecas" class="grade6"></div>
-</section>
-<section id="medalhas" class="pag" hidden>
-  <div class="topo"><button class="b" data-vai="extras">Voltar</button></div>
-  <h2>Medalhas</h2>
-  <p class="sub2" id="nmed"></p>
-  <div id="lmed" class="grade6"></div>
-</section>
-<section id="treino" class="pag" hidden>
-  <div class="topo"><button class="b" data-vai="extras">Voltar</button></div>
-  <h2>Treino</h2>
-  <p class="sub2" id="ntre"></p>
-  <div id="ltre" class="grade6"></div>
-</section>
-<section id="dupla" class="pag" hidden>
-  <div class="topo"><button class="b" data-vai="extras">Voltar</button></div>
-  <h2>Dois jogadores</h2>
-  <p>No mesmo aparelho, um de cada vez. No futebol, os dois jogam juntos!</p>
-  <div class="grade6">
-    <button class="cartao" data-dupla="montes" data-des="osso"><span>Duelo dos ossos</span></button>
-    <button class="cartao" data-dupla="mordida" data-des="pao"><span>Mordidas</span></button>
-    <button class="cartao" data-dupla="gols" data-des="bola"><span>Futebol</span></button>
-  </div>
-</section>
-<section id="criar" class="pag" hidden>
-  <div class="topo"><button class="b" data-vai="extras">Voltar</button></div>
-  <h2>Crie sua pergunta</h2>
-  <p>Escreva, crie o link e mande para um amigo. Não coloque nome completo, telefone nem endereço!</p>
-  <label><span>Pergunta</span><textarea id="cq" rows="2" maxlength="140"></textarea></label>
-  <label><span>Resposta 1</span><input id="c0" maxlength="40"></label>
-  <label><span>Resposta 2</span><input id="c1" maxlength="40"></label>
-  <label><span>Resposta 3</span><input id="c2" maxlength="40"></label>
-  <label><span>Resposta 4</span><input id="c3" maxlength="40"></label>
-  <label><span>Qual é a certa?</span><select id="ccerta"><option value="0">1</option><option value="1">2</option><option value="2">3</option><option value="3">4</option></select></label>
-  <button class="b" id="cfaz">Criar o link</button>
-  <p id="cmsg" role="status"></p>
-  <div id="clink" hidden><input id="curl" readonly aria-label="Link da pergunta"><div class="linha6" style="margin-top:12px"><button class="b" id="ccopia">Enviar ou copiar</button><button class="b" id="ctesta">Testar</button></div></div>
-</section>
-<section id="diploma" class="pag" hidden>
-  <div class="topo"><button class="b" data-vai="extras">Voltar</button></div>
-  <h2>Diploma</h2>
-  <p id="dipno">Zere o jogo em qualquer modo para ganhar o seu diploma, assinado pelo Dom Bigode!</p>
-  <div id="dipsim" hidden>
-    <label><span>Seu apelido (não use o nome completo)</span><input id="apelido" maxlength="16" autocomplete="off"></label>
-    <img id="dipi" alt="Diploma"><canvas id="dipc"></canvas>
-    <p>Para guardar, toque no botão ou segure o dedo na imagem.</p>
-    <button class="b" id="dipsalva">Guardar ou enviar</button>
-  </div>
-</section>
-<section id="jogos" class="pag" hidden>
-  <div class="topo"><button class="b" data-vai="extras">Voltar</button></div>
-  <h2>Todos os jogos</h2>
-  <div id="serie" class="grade6"></div>
+  <p>O jogo guarda seu recorde e a pergunta em que você parou neste aparelho.</p>
 </section>
 <section id="creditos" class="pag" hidden>
-  <div class="topo"><button class="b" data-vai="extras">Voltar</button></div>
+  <div class="topo"><button class="b volta">Voltar</button></div>
   <h2>Créditos</h2>
   <dl>
     <dt>Ideia e criação</dt><dd>Turma do Caramelo</dd>
@@ -311,21 +212,14 @@ label{display:block;margin:0 0 12px;font-size:20px}input,select,textarea{display
   <p>Este é um jogo de fã, com perguntas próprias. Não é um produto oficial do Gênio Quiz.</p>
   <p>Se puder, adote um caramelo de verdade.</p>
 </section>
-<section id="hq" hidden>
-  <h2 id="hqt"></h2>
-  <div id="quadros"></div>
-  <button class="b grande" id="hqvai">Vamos!</button>
-</section>
-
 <section id="jogo" hidden>
   <div class="topo">
-    <button id="num" aria-label="Número da pergunta">0</button>
+    <span id="num" aria-label="Número da pergunta">0</span>
     <button class="b" id="sair">Menu</button>
     <button class="b" id="som">Som: sim</button>
-    <button class="b" id="mus" aria-label="Música" data-des="nota"></button>
   </div>
   <div class="linhav"><div class="barra"><i id="prog"></i></div><span id="vidas"></span></div>
-  <div class="placar5"><span id="rua"></span><span id="ossos"></span><button id="dica"></button><span id="mini"></span></div>
+  <div class="placar5"><span id="rua"></span><span id="mini"></span></div>
   <div id="cron" hidden><i></i></div>
   <h2 id="q"></h2>
   <div id="palco"></div>
@@ -336,16 +230,12 @@ label{display:block;margin:0 0 12px;font-size:20px}input,select,textarea{display
 <section id="fimjogo" hidden>
   <h2 id="ft"></h2>
   <p id="zoa"></p>
-  <p id="mia"></p>
   <p id="placar"></p>
   <span id="titulo"></span>
-  <div><button class="b grande" id="denovo">Tentar de novo</button><button class="b" id="verdip" data-vai="diploma" hidden>Meu diploma</button><button class="b" id="defesta" hidden>Ver a festa</button><button class="b" data-vai="menu">Menu</button></div>
+  <div><button class="b grande" id="denovo">Tentar de novo</button><button class="b" id="defesta" hidden>Ver a festa</button><button class="b" id="pmenu">Menu</button></div>
   <div id="foto"></div>
 </section>
 
-<div id="gatao"></div>
-<div id="dicona" hidden><div><p id="dicat"></p><button class="b" id="dicaok">Entendi!</button></div></div>
-<div id="aviso" role="status" hidden></div>
 <div id="festa" hidden></div>
 
 <script src="desenhos.js"></script>
